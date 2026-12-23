@@ -35,8 +35,8 @@ class StatementOverviewViewSpec extends SpecBase {
       val doc = Jsoup.parse(html.body)
 
       doc.title must include(messages("statement.title"))
+      doc.select(".govuk-caption-l").text mustBe messages("statement.registrationNumber", regNumber)
       doc.select("[data-testid=account-overview-heading]").text mustBe messages("statement.heading", messages(Regime.MGD.messageKey))
-      doc.select("[data-testid=registration-number]").text mustBe messages("statement.registrationNumber", regNumber)
     }
 
     "must render the date range" in new Setup {

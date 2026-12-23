@@ -36,10 +36,14 @@
     backLink      = Some(s"${appConfig.managementFrontendUrl}/manage-your-machine-games-duty")
 ) {
 
-    <h1 class="govuk-heading-l govuk-!-margin-bottom-2" data-testid="account-overview-heading">
+        <span class="govuk-caption-l">@messages(
+                "statement.registrationNumber", regNumber
+        )</span>
+
+    <h1 class="govuk-heading-l" data-testid="account-overview-heading">
         @messages("statement.heading", messages(regime.messageKey))
     </h1>
-    <p class="govuk-body govuk-!-margin-bottom-1" data-testid="registration-number">@messages("statement.registrationNumber", regNumber)</p>
+
     <h2 class="govuk-heading-m" data-testid="current-balance">
         @if(overview.total > 0) {
             @Html(messages("statement.currentBalanceOwed", CurrencyFormatter.formattedAmountHtml(overview.total)))
