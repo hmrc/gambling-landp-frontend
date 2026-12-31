@@ -371,12 +371,14 @@ site.pagination.page = tudalen
 checkYourAnswers.title = Check your answers
 checkYourAnswers.heading = Check your answers
 
-journeyRecovery.continue.title = Sorry, there is a problem with the service
-journeyRecovery.continue.heading = Sorry, there is a problem with the service
-journeyRecovery.continue.guidance = [Add content to explain how to proceed.]
-journeyRecovery.startAgain.title = Sorry, there is a problem with the service
-journeyRecovery.startAgain.heading = Sorry, there is a problem with the service
-journeyRecovery.startAgain.guidance = [Add content to explain why the user needs to start again.]
+journeyRecovery.continue.title = Mae’n ddrwg gennym, mae problem gyda’r gwasanaeth
+journeyRecovery.continue.heading = Mae’n ddrwg gennym, mae problem gyda’r gwasanaeth
+journeyRecovery.continue.guidance = Rhowch gynnig arall arni yn nes ymlaen, neu cysylltwch â
+journeyRecovery.continue.guidance.link = Desg Gymorth Gwasanaethau Ar-lein CThEF (yn agor tab newydd)
+journeyRecovery.startAgain.title = Mae’n ddrwg gennym, mae problem gyda’r gwasanaeth
+journeyRecovery.startAgain.heading = Mae’n ddrwg gennym, mae problem gyda’r gwasanaeth
+journeyRecovery.startAgain.guidance = Rhowch gynnig arall arni yn nes ymlaen, neu cysylltwch â
+journeyRecovery.startAgain.guidance.link = Desg Gymorth Gwasanaethau Ar-lein CThEF (yn agor tab newydd)
 
 signedOut.title = Er eich diogelwch, gwnaethom eich allgofnodi
 signedOut.heading = Er eich diogelwch, gwnaethom eich allgofnodi

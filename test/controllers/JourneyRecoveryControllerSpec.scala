@@ -17,6 +17,7 @@
 package controllers
 
 import base.SpecBase
+import config.FrontendAppConfig
 import play.api.test.FakeRequest
 import play.api.test.Helpers.*
 import uk.gov.hmrc.play.bootstrap.binders.RedirectUrl
@@ -39,9 +40,11 @@ class JourneyRecoveryControllerSpec extends SpecBase {
           val result = route(application, request).value
 
           val continueView = application.injector.instanceOf[JourneyRecoveryContinueView]
+          val appConfig = application.injector.instanceOf[FrontendAppConfig]
 
           status(result) mustEqual OK
-          contentAsString(result) mustEqual continueView(continueUrl.unsafeValue)(request, messages(application)).toString
+          contentAsString(result) mustEqual
+            continueView(continueUrl.unsafeValue, appConfig.hmrcOnlineServiceDesk)(request, messages(application)).toString
         }
       }
     }
@@ -59,9 +62,10 @@ class JourneyRecoveryControllerSpec extends SpecBase {
           val result = route(application, request).value
 
           val startAgainView = application.injector.instanceOf[JourneyRecoveryStartAgainView]
+          val appConfig = application.injector.instanceOf[FrontendAppConfig]
 
           status(result) mustEqual OK
-          contentAsString(result) mustEqual startAgainView()(request, messages(application)).toString
+          contentAsString(result) mustEqual startAgainView(appConfig.hmrcOnlineServiceDesk)(request, messages(application)).toString
         }
       }
     }
@@ -78,9 +82,10 @@ class JourneyRecoveryControllerSpec extends SpecBase {
           val result = route(application, request).value
 
           val startAgainView = application.injector.instanceOf[JourneyRecoveryStartAgainView]
+          val appConfig = application.injector.instanceOf[FrontendAppConfig]
 
           status(result) mustEqual OK
-          contentAsString(result) mustEqual startAgainView()(request, messages(application)).toString
+          contentAsString(result) mustEqual startAgainView(appConfig.hmrcOnlineServiceDesk)(request, messages(application)).toString
         }
       }
     }
